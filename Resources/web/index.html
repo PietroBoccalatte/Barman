@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Everything is local: no network access of any kind (so a hostile reply can't phone home through an image URL). -->
+<meta http-equiv="Content-Security-Policy"
+      content="default-src file: data: blob: 'unsafe-inline' 'unsafe-eval'; connect-src 'none'; img-src file: data: blob:; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Aside chat</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="vendor/hljs/github.min.css" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" href="vendor/hljs/github-dark.min.css" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="chat"></div>
+<div id="err" hidden></div>
+<script src="vendor/purify.min.js"></script>
+<script src="vendor/marked.min.js"></script>
+<script src="vendor/hljs/highlight.min.js"></script>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="circuit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

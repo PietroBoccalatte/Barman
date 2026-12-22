@@ -1,0 +1,79 @@
+{
+  "_readme": [
+    "Edit this one file, then run ./build.sh --install. Everything below is applied across the whole app:",
+    "the chat window, menus, menu bar, Finder name, app icon and installer (DMG).",
+    "text.size is the chat text size in points (10-26, default 14); text.equationScale resizes equations on their own (0.6-2.5, 1 = default). Colours are #RRGGBB. Symbols are SF Symbol names (free 'SF Symbols' app from Apple lists them all).",
+    "A wrong colour or symbol name falls back to the default, so a typo never breaks the app.",
+    "If you change the name, colours, logoSymbol or iconImage, the app icon and DMG artwork are redrawn automatically",
+    "(needs: pip3 install pillow numpy  and, for iconImage, scipy). Changing bundleId makes macOS treat it as a new app."
+  ],
+
+  "appName": "Barman",
+  "bundleId": "local.Barman",
+
+  "iconImage": "Resources/icon-source.png",
+
+  "greeting": "What can I serve you with?",
+  "tip": "",
+  "placeholder": "Ask anything…",
+  "placeholderScreen": "Ask about your screen…",
+
+  "quickActions": [
+    { "title": "Answer these questions", "symbol": "pencil.and.scribble",
+      "prompt": "Look at these questions and answer them one by one with working.", "screen": true },
+    { "title": "Check this answer", "symbol": "exclamationmark.bubble",
+      "prompt": "Is there an error or problem on my screen? Explain what it means and how to fix it.", "screen": true },
+    { "title": "Summarize clipboard", "symbol": "doc.on.clipboard",
+      "prompt": "Summarize the clipboard contents.", "clipboard": true }
+  ],
+
+  "logoSymbol": "suit.spade.fill",
+  "menuBarSymbol": "suit.spade.fill",
+
+  "symbols": {
+    "send": "arrow.up",
+    "stop": "stop.fill",
+    "attach": "paperclip",
+    "screen": "eye",
+    "screenActive": "eye.fill",
+    "clipboard": "doc.on.clipboard",
+    "web": "globe",
+    "webAsk": "text.magnifyingglass",
+    "newChat": "square.and.pencil",
+    "save": "tray.and.arrow.down",
+    "saved": "checkmark",
+    "more": "ellipsis",
+    "model": "cpu",
+    "idle": "bed.double.fill",
+    "drop": "doc.badge.plus",
+    "warning": "exclamationmark.triangle.fill",
+    "remove": "xmark.circle.fill",
+    "webSearch": "magnifyingglass",
+    "webPage": "globe",
+    "file": "doc.text"
+  },
+
+  "colors": {
+    "accent": "#C1121F",
+    "accent2": "#1F1F24",
+    "linkLight": "#3B5BDB",
+    "linkDark": "#93ABFF",
+    "glow1": "#FF375F",
+    "glow2": "#FF9F0A"
+  },
+
+  "fixModel": "llama3.2:latest",
+
+  "text": {
+    "size": 14,
+    "equationScale": 1.0
+  },
+
+  "window": {
+    "style": "blur",
+    "lightColor": "#FFFFFF",
+    "darkColor": "#1E1E22",
+    "tintOpacity": 0,
+    "cornerRadius": 22
+  }
+}
